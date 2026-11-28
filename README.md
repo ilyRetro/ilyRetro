@@ -59,31 +59,6 @@
 
 ---
 
-## 🚛 ZONA GAMERS — Truckers Latinoamérica
-Landing page para una comunidad latina de American Truck Simulator.
-
----
-
-<p align="center">
-  <a href="https://ilyretro.github.io/ZONA-GAMERS/">
-    <img src="https://raw.githubusercontent.com/ilyRetro/ZONA-GAMERS/main/assets/img/preview-zona-gamers.png"
-    width="100%"
-    alt="Vista previa de ZONA GAMERS">
-  </a>
-</p>
-
-**Tecnologías:** HTML5 · CSS3 · JavaScript · GitHub Pages
-- 🎮 Diseño gamer personalizado.
-- 🚛 Fondo temático de American Truck Simulator.
-- 💬 Integración con Discord.
-- 🟢 Visualización de miembros conectados y totales.
-- 📱 Diseño adaptable a diferentes dispositivos.
-- 🌐 Publicado con GitHub Pages.
-
-🔗 [VISITAR PÁGINA WEB](https://ilyretro.github.io/ZONA-GAMERS/)
-
-*Diseñado y desarrollado por Bragga 🚀*
-
 <h3 align="center">📊 Mi actividad en GitHub</h3>
 
 <p align="center">
